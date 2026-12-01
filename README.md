@@ -4,7 +4,7 @@
 
 **Junhua You, Shaohua Wu, Aolin Liu, Yajing Deng, and Qinyu Zhang**
 
-This repository accompanies the paper. To see how the method works, run Examples 3 and 4 on the same length-16 code. Example 3 enumerates the low-weight words directly. Example 4 shows how polar projection recovers the same exclusion conditions. To check a simulation curve, look it up by figure, legend and decoder list size, then inspect its frozen expressions or rebuild it from its construction inputs.
+This repository accompanies the [paper](https://arxiv.org/abs/2611.32145). To see how the method works, run Examples 3 and 4 on the same length-16 code. Example 3 enumerates the low-weight words directly. Example 4 shows how polar projection recovers the same exclusion conditions. To check a simulation curve, look it up by figure, legend and decoder list size, then inspect its frozen expressions or rebuild it from its construction inputs.
 
 ## Quick start
 
